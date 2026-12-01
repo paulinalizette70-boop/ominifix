@@ -2,6 +2,8 @@
 
 [![Pruebas de Omnifix](https://github.com/paulinalizette70-boop/ominifix/actions/workflows/pruebas.yml/badge.svg)](https://github.com/paulinalizette70-boop/ominifix/actions/workflows/pruebas.yml)
 
+![Vista del diagnóstico de Omnifix](docs/preview_diagnostico.jpg)
+
 Omnifix toma como **referencia funcional** el recorrido de iFixit: encontrar un equipo, explorar problemas, consultar guías y dar seguimiento a una reparación. La aplicación, código, colores y textos son propios. En Omnifix se añade una opción de **observación de fotografías mediante IA** que complementa el diagnóstico por síntomas y reglas.
 
 ## Requisitos
@@ -105,7 +107,7 @@ La opción de interpretación visual consume una **API externa que debe configur
 - En el menú lateral, consultar **Dispositivos** y **Biblioteca de guías**; luego seleccionar **Nuevo diagnóstico** para ejecutar un caso.
 - Entrar con la cuenta de demostración y guardar un caso en **Mi historial**.
 - Ejecutar `npm.cmd test` para verificar de manera independiente la API, las reglas, el control de acceso y la integración visual simulada.
-- Revisar `docs/DSD_Y_MEMORIA.md` para consultar el resumen del DSD y la memoria técnica; `docs/RECORRIDO_DE_EVALUACION.md` resume la prueba de aceptación.
+- Consultar el [DSD en PDF](docs/Omnifix_DSD_Entrega_Final.pdf), su [versión editable](docs/Omnifix_DSD_Entrega_Final.docx) y la [versión de lectura](docs/DSD_Y_MEMORIA.md); `docs/RECORRIDO_DE_EVALUACION.md` resume la prueba de aceptación.
 
 
 ## Equipo
