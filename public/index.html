@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#221d2b" />
+  <meta name="description" content="Omnifix: plataforma de diagnóstico guiado de drones y robots." />
+  <title>Omnifix · Diagnóstico guiado</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#inicio" data-page="inicio" aria-label="Omnifix, inicio"><span class="brand-symbol" aria-hidden="true">✳</span><span>omni<span class="brand-fix">fix</span><small>LABORATORIO DE DIAGNÓSTICO</small></span></a>
+      <div class="sidebar-heading">ESPACIO DE TRABAJO</div>
+      <nav class="nav" aria-label="Navegación principal">
+        <button type="button" class="nav-link active" data-page="inicio"><span class="nav-ico">◫</span> Resumen</button>
+        <button type="button" class="nav-link" data-page="diagnostico"><span class="nav-ico">✦</span> Nuevo diagnóstico</button>
+        <button type="button" class="nav-link" data-page="dispositivos"><span class="nav-ico">▣</span> Dispositivos</button>
+        <button type="button" class="nav-link" data-page="guias"><span class="nav-ico">▤</span> Biblioteca de guías</button>
+        <button type="button" class="nav-link" data-page="historial"><span class="nav-ico">◷</span> Mi historial</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-note"><span class="note-glyph">✧</span><strong>Diagnóstico responsable</strong><p>Una orientación para comenzar. La revisión profesional sigue siendo indispensable ante señales de riesgo.</p></div>
+        <div class="side-user" id="sideUser"><span class="avatar">?</span><div><strong>Invitado</strong><small>Explora Omnifix</small></div></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumbs"><span class="crumb-home">OMNIFIX</span><span class="crumb-divider">/</span><span id="crumb">Resumen</span></div>
+        <div class="top-actions"><span class="env-badge"><span class="status-dot"></span> Prototipo funcional</span><button class="top-account" id="accountBtn" type="button">Iniciar sesión <span>↗</span></button></div>
+      </header>
+      <main id="main" tabindex="-1"><div class="loading">Preparando tu espacio de trabajo…</div></main>
+      <footer class="footer">OMNIFIX <span>·</span> Ingeniería Informática <span>·</span> Las recomendaciones no sustituyen una inspección técnica.</footer>
+    </div>
+  </div>
+  <dialog id="authDialog" class="modal">
+    <form id="authForm" method="dialog" class="modal-card">
+      <button type="button" class="close-modal" data-close-dialog="authDialog" aria-label="Cerrar">×</button>
+      <div class="eyebrow">ACCESO A OMNIFIX</div>
+      <h2 id="authTitle">Bienvenido de nuevo</h2>
+      <p class="muted">Guarda diagnósticos y vuelve a consultarlos cuando los necesites.</p>
+      <div class="field" id="nameField" hidden><label for="authName">Nombre</label><input id="authName" name="name" autocomplete="name" maxlength="80" /></div>
+      <div class="field"><label for="authEmail">Correo</label><input id="authEmail" name="email" type="email" required autocomplete="email" /></div>
+      <div class="field"><label for="authPassword">Contraseña</label><input id="authPassword" name="password" type="password" required minlength="10" autocomplete="current-password" /></div>
+      <button class="btn primary full" id="authSubmit" type="submit">Entrar a mi cuenta</button>
+      <button class="link-button" id="toggleAuth" type="button">Crear una cuenta nueva</button>
+      <button class="btn ghost full" id="demoLogin" type="button" hidden>Entrar con cuenta de demostración</button>
+    </form>
+  </dialog>
+  <dialog id="guideDialog" class="modal guide-modal"><article class="modal-card"><button type="button" class="close-modal" data-close-dialog="guideDialog" aria-label="Cerrar">×</button><div id="guideContent"></div></article></dialog>
+  <div role="status" aria-live="polite" id="toast" class="toast" hidden></div>
+</body>
+</html>

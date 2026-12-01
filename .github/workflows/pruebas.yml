@@ -1,0 +1,23 @@
+name: Pruebas de Omnifix
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obtener código
+        uses: actions/checkout@v4
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.16.0'
+      - name: Revisar sintaxis del servidor
+        run: node --check server.js
+      - name: Ejecutar pruebas automatizadas
+        run: npm test

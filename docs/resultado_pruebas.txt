@@ -1,0 +1,175 @@
+
+> omnifix@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# (node:4090) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Omnifix - flujo de aceptación integral
+    # Subtest: API responde con salud y motor de reglas
+    ok 1 - API responde con salud y motor de reglas
+      ---
+      duration_ms: 43.988081
+      type: 'test'
+      ...
+    # Subtest: Catálogo conserva cuatro dispositivos
+    ok 2 - Catálogo conserva cuatro dispositivos
+      ---
+      duration_ms: 6.054205
+      type: 'test'
+      ...
+    # Subtest: Síntomas y guías disponibles
+    ok 3 - Síntomas y guías disponibles
+      ---
+      duration_ms: 6.259757
+      type: 'test'
+      ...
+    # Subtest: Existen seis guías con pasos y advertencias
+    ok 4 - Existen seis guías con pasos y advertencias
+      ---
+      duration_ms: 17.554148
+      type: 'test'
+      ...
+    # Subtest: Diagnóstico por reglas y causalidad
+    ok 5 - Diagnóstico por reglas y causalidad
+      ---
+      duration_ms: 7.455468
+      type: 'test'
+      ...
+    # Subtest: La configuración de robot usa fallas de movilidad
+    ok 6 - La configuración de robot usa fallas de movilidad
+      ---
+      duration_ms: 2.124028
+      type: 'test'
+      ...
+    # Subtest: Detención por riesgos físicos
+    ok 7 - Detención por riesgos físicos
+      ---
+      duration_ms: 3.310535
+      type: 'test'
+      ...
+    # Subtest: Entradas inválidas no se procesan
+    ok 8 - Entradas inválidas no se procesan
+      ---
+      duration_ms: 7.048078
+      type: 'test'
+      ...
+    # Subtest: No permite guardar diagnósticos de invitados
+    ok 9 - No permite guardar diagnósticos de invitados
+      ---
+      duration_ms: 2.557256
+      type: 'test'
+      ...
+    # Subtest: Registro seguro y cookie HttpOnly
+    ok 10 - Registro seguro y cookie HttpOnly
+      ---
+      duration_ms: 50.748992
+      type: 'test'
+      ...
+    # Subtest: No permite correo duplicado ni contraseña corta
+    ok 11 - No permite correo duplicado ni contraseña corta
+      ---
+      duration_ms: 3.422795
+      type: 'test'
+      ...
+    # Subtest: Guarda y recupera diagnóstico del propietario
+    ok 12 - Guarda y recupera diagnóstico del propietario
+      ---
+      duration_ms: 4.411957
+      type: 'test'
+      ...
+    # Subtest: Modifica estado del caso
+    ok 13 - Modifica estado del caso
+      ---
+      duration_ms: 3.791053
+      type: 'test'
+      ...
+    # Subtest: Adjunta imagen y valida firma real
+    ok 14 - Adjunta imagen y valida firma real
+      ---
+      duration_ms: 7.134215
+      type: 'test'
+      ...
+    # Subtest: Los casos son privados entre usuarios
+    ok 15 - Los casos son privados entre usuarios
+      ---
+      duration_ms: 49.024197
+      type: 'test'
+      ...
+    # Subtest: Sesión invalidada al salir
+    ok 16 - Sesión invalidada al salir
+      ---
+      duration_ms: 2.450679
+      type: 'test'
+      ...
+    # Subtest: Inicio de sesión con contraseña verificada
+    ok 17 - Inicio de sesión con contraseña verificada
+      ---
+      duration_ms: 86.586006
+      type: 'test'
+      ...
+    # Subtest: No expone archivos de la base de datos
+    ok 18 - No expone archivos de la base de datos
+      ---
+      duration_ms: 1.866488
+      type: 'test'
+      ...
+    # Subtest: Demo cerrada por defecto y CSP disponible
+    ok 19 - Demo cerrada por defecto y CSP disponible
+      ---
+      duration_ms: 5.477415
+      type: 'test'
+      ...
+    1..19
+ok 1 - Omnifix - flujo de aceptación integral
+  ---
+  duration_ms: 3361.611754
+  type: 'test'
+  ...
+# (node:4091) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Formato y seguridad de fotografías
+ok 2 - Formato y seguridad de fotografías
+  ---
+  duration_ms: 7.223517
+  type: 'test'
+  ...
+# Subtest: Normaliza una respuesta visual y evita identificadores no reconocidos
+ok 3 - Normaliza una respuesta visual y evita identificadores no reconocidos
+  ---
+  duration_ms: 1.270972
+  type: 'test'
+  ...
+# Subtest: La solicitud de visión se limita a observaciones y no persiste la imagen
+ok 4 - La solicitud de visión se limita a observaciones y no persiste la imagen
+  ---
+  duration_ms: 0.934436
+  type: 'test'
+  ...
+# Subtest: No finge un resultado sin servicio de visión
+ok 5 - No finge un resultado sin servicio de visión
+  ---
+  duration_ms: 0.348754
+  type: 'test'
+  ...
+# Subtest: API informa su disponibilidad, valida dispositivo y admite integración simulada
+ok 6 - API informa su disponibilidad, valida dispositivo y admite integración simulada
+  ---
+  duration_ms: 104.46351
+  type: 'test'
+  ...
+# Subtest: Interfaz contiene carga de fotografías, consentimiento, guías navegables
+ok 7 - Interfaz contiene carga de fotografías, consentimiento, guías navegables
+  ---
+  duration_ms: 0.533846
+  type: 'test'
+  ...
+1..7
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3414.286225

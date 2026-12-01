@@ -1,0 +1,25 @@
+# Información privada del sistema y sus usuarios
+data/*
+!data/.gitkeep
+!data/evidence/
+data/evidence/*
+!data/evidence/.gitkeep
+
+# Claves, credenciales y archivos locales
+.env*
+!.env.example
+*.sqlite
+*.sqlite-*
+*.db
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Archivos generados por herramientas
+node_modules/
+coverage/
+.nyc_output/
+.DS_Store
+Thumbs.db
+*.log

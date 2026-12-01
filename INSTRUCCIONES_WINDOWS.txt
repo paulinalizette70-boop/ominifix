@@ -1,0 +1,18 @@
+OMNIFIX — INSTRUCCIONES EN WINDOWS
+
+1) Abre PowerShell dentro de la carpeta del proyecto.
+2) Ejecuta: npm.cmd run demo
+3) Abre: http://localhost:3000
+4) Para pruebas: npm.cmd test
+
+PARA ACTIVAR EL ANALISIS REAL DE FOTOGRAFIAS (OPCIONAL)
+En la misma ventana de PowerShell, ANTES de iniciar Omnifix:
+  $env:OPENAI_API_KEY="TU_CLAVE_PRIVADA"
+  npm.cmd run demo
+
+Si no agregas una clave API, la aplicación seguirá funcionando con
+fotografías de evidencia, preguntas, motor de reglas y guías paso a paso.
+No se debe pegar una clave privada en el código ni en GitHub.
+Los servicios de IA pueden generar costos adicionales.
+
+La base de datos de esta version es SQLite local, no MySQL remoto.
